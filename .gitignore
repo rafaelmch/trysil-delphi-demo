@@ -1,0 +1,12 @@
+# Delphi generated and local files
+*.dproj.local
+*.identcache
+__history/
+__recovery/
+Win32/
+Win64/
+*.dcu
+*.exe
+*.bpl
+*.dcp
+*.map

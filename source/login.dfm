@@ -1,0 +1,153 @@
+object frmLogin: TfrmLogin
+  Left = 0
+  Top = 0
+  BorderIcons = [biSystemMenu]
+  BorderStyle = bsSingle
+  Caption = 'Trysil - Rafael Hassegawa'
+  ClientHeight = 145
+  ClientWidth = 232
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  KeyPreview = True
+  Position = poScreenCenter
+  PrintScale = poPrintToFit
+  OnClose = FormClose
+  OnKeyPress = FormKeyPress
+  OnShow = FormShow
+  TextHeight = 13
+  object PanelWorkArea: TPanel
+    Left = 0
+    Top = 0
+    Width = 232
+    Height = 145
+    Align = alClient
+    BevelOuter = bvNone
+    Caption = 'panel'
+    Color = clGray
+    ParentBackground = False
+    ShowCaption = False
+    TabOrder = 0
+    object Panel1: TPanel
+      Left = 0
+      Top = 104
+      Width = 232
+      Height = 41
+      Align = alBottom
+      Color = clWhite
+      ParentBackground = False
+      TabOrder = 0
+      object btnConfirma: TButton
+        Left = 36
+        Top = 6
+        Width = 75
+        Height = 25
+        Caption = 'Confirma'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentFont = False
+        TabOrder = 0
+        OnClick = btnConfirmaClick
+      end
+      object btnCancelar: TButton
+        Left = 116
+        Top = 6
+        Width = 75
+        Height = 25
+        Caption = 'Cancelar'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentFont = False
+        TabOrder = 1
+        OnClick = btnCancelarClick
+      end
+    end
+    object Panel2: TPanel
+      Left = 0
+      Top = 0
+      Width = 232
+      Height = 104
+      Align = alClient
+      Color = clSkyBlue
+      ParentBackground = False
+      TabOrder = 1
+      object Label1: TLabel
+        Left = 14
+        Top = 14
+        Width = 41
+        Height = 18
+        Caption = 'Login'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -15
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object Label2: TLabel
+        Left = 14
+        Top = 45
+        Width = 73
+        Height = 18
+        Caption = 'Password'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -15
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object Label3: TLabel
+        Left = 14
+        Top = 85
+        Width = 114
+        Height = 13
+        Caption = 'User A / Password A'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -11
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold, fsItalic]
+        ParentFont = False
+      end
+      object txtLogin: TEdit
+        Left = 98
+        Top = 11
+        Width = 117
+        Height = 26
+        CharCase = ecUpperCase
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -15
+        Font.Name = 'Tahoma'
+        Font.Style = []
+        ParentFont = False
+        TabOrder = 0
+      end
+      object txtSenha: TEdit
+        Left = 98
+        Top = 42
+        Width = 117
+        Height = 26
+        CharCase = ecUpperCase
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -15
+        Font.Name = 'Tahoma'
+        Font.Style = []
+        ParentFont = False
+        PasswordChar = '*'
+        TabOrder = 1
+      end
+    end
+  end
+end
